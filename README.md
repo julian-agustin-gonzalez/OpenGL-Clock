@@ -1,5 +1,7 @@
 # Simple clock implementation in C++ and openGL
 
+![](https://github.com/julian-agustin-gonzalez/OpenGL-Clock/blob/main/preview.png?raw=true)
+
 This project demonstrates how to create a simple clock using C++ and openGL.
 
 ## Libraries Used
